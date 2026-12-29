@@ -1,9 +1,18 @@
-# Projeto Análise Multivariada II 
+# Análise multivariada: desempenho das equipes da NFL em 2007
 
-## Descrição
-Nesse estudo foi considerado o conjunto de dados "NFL2007Standings" disponivel no pacote "Stat2Data" do R, o objetivo deste estudo é analisar o desempenho das equipes da NFL na temporada regular de 2007 utilizando os métodos: Componentes Principais, Análise Fatorial e Métodos de Agrupamentos. Além de analisar como o desempenho ofensivo/defensivo (Pontos Feitos, Touchdowns Marcados e Pontos Sofridos) está relacionado ao sucesso geral de uma equipe (representado por "Derrotas","Percentual de Vitórias" e "Diferença de Pontos") na NFL através da Análise de Correlação Canônica e é feito também a análise dediscriminante para construir modelos que possam classificar o desempenho final das equipes da NFL em "Superior", "Mediano" ou "Pior" com base em suas estatísticas de desempenho (Derrotas, Pontos Feitos, Pontos Sofridos e Touchdowns), esses modelos são construídos usando LDA e QDA e avaliados quanto à precisão de classificação.
+O estudo utiliza o conjunto de dados `NFL2007Standings`, disponível no pacote `Stat2Data` do R, para examinar o desempenho das equipes durante a temporada regular de 2007.
 
-São três documentos (códigos e PDF's) mesclados em um
+A análise considera indicadores ofensivos, como pontos feitos e touchdowns, e indicadores defensivos, como pontos sofridos. O objetivo é investigar como essas variáveis se relacionam com o desempenho geral das equipes, representado por derrotas, percentual de vitórias e diferença de pontos.
 
-## Documentação Adicional
-Para uma explicação detalhada sobre os resultados obtidos desse código, consulte o [documento PDF de explicação](https://drive.google.com/file/d/1QoYRCR6XX9QxsFd3gAJbdZJIUM6vWQff/view?usp=sharing).
+## Métodos utilizados
+
+- Análise de Componentes Principais e Análise Fatorial para estudar a estrutura das variáveis.
+- Métodos de agrupamento para identificar grupos de equipes com características semelhantes.
+- Correlação Canônica para avaliar a relação entre os conjuntos de indicadores ofensivos e defensivos e as medidas de desempenho.
+- Análise Discriminante Linear (LDA) e Quadrática (QDA) para classificar as equipes em três categorias: Superior, Mediano e Pior.
+
+Os modelos discriminantes são avaliados pela precisão de classificação. Os códigos e documentos do estudo estão reunidos neste diretório.
+
+## Material complementar
+
+A explicação dos procedimentos e dos resultados está disponível no [documento em PDF](https://drive.google.com/file/d/1QoYRCR6XX9QxsFd3gAJbdZJIUM6vWQff/view?usp=sharing).
